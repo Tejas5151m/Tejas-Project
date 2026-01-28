@@ -1,0 +1,22 @@
+# Node / Frontend
+node_modules/
+dist/
+build/
+.next/
+.out/
+
+# Backend (Java / Spring)
+target/
+*.log
+
+# Env files
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
